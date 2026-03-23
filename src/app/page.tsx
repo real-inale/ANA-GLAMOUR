@@ -1,0 +1,23 @@
+import Navbar from "@/components/Navbar";
+import Hero from "@/components/Hero";
+import Services from "@/components/Services";
+import About from "@/components/About";
+import Gallery from "@/components/Gallery";
+import Contact from "@/components/Contact";
+import EntranceAnimation from "@/components/EntranceAnimation";
+
+export default function Home() {
+  return (
+    <>
+      <EntranceAnimation />
+      <Navbar />
+      <main className="w-full">
+        <Hero />
+        <Services />
+        <About />
+        <Gallery />
+        <Contact />
+      </main>
+    </>
+  );
+}
